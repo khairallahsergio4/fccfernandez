@@ -33,6 +33,7 @@ export default function DonateSection() {
               <div className="space-y-1 text-sm">
                 <p><strong> {t("contacto.banco")}:</strong> Banco Nación Argentina</p>
                 <p><strong> {t("contacto.numero")}:</strong> 2601129548</p>
+                <p><strong> {t("contacto.cbu")}:</strong> 0110260640026011295480</p>
                 <p><strong> {t("contacto.sucursal")}:</strong> Fernández, Santiago del Estero</p>
                 <p><strong>CUIT:</strong> 30-61952889-8</p>
                 <p><strong>{t("contacto.titular")}:</strong>{t("contacto.nombreFundacion")}</p>

@@ -14,10 +14,13 @@
       "item1":"La Fundación",
       "item2":"¿Quienes somos?",
       "item3":"Consejo de Administracion",
-      "item4":"Historia",
-      "item5":"Voluntarios Alemanes",
-      "item6":"Jardin de Infantes",
-      "item7":"Turismo"
+      "item4":"Carta Circular",
+      "item5":"Historia",
+      "item6":"Voluntarios Alemanes",
+      "item7":"Jardin de Infantes",
+      "item8":"Turismo",
+      "item9":"Contacto"
+
     },
 
     "escuela":{
@@ -25,7 +28,9 @@
       "item2":"Institucional",
       "item3":"Oferta Educativa",
       "item4":"Equipo Directivo y Docente",
-      "item5":"Inscripciones"
+      "item5":"Inscripciones",
+      "item6":"Contacto"
+
     },
 
      "productos":{
@@ -89,14 +94,20 @@
   },
 
 
-  "noticias":{
+"noticias": {
+  "tag": "Seguinos en redes",
+  "heading": "Últimas novedades",
+  "intro": "Conocé las actividades, proyectos y noticias de nuestra Fundación.",
+  "subtitle": "Estamos conectados con nuestra comunidad",
+  "description": "A través de nuestra página de Facebook compartimos novedades institucionales, actividades educativas, proyectos y momentos importantes de nuestra comunidad.",
+  "newsTitle": "Noticias y actividades",
+  "newsDescription": "Conocé lo que hacemos día a día.",
+  "button": "Visitar nuestra página",
+  "feedTitle": "Publicaciones recientes",
+  "feedDescription": "Nuestra actividad en Facebook",
+  "footer": "Seguinos en Facebook para mantenerte informado."
+},
 
-    "titulo":"Noticias y Novedades",
-    "subtitulo":"Lo que sucede en la Fundación",
-    "texto":"Enterate de nuestras actividades, capacitaciones, eventos y proyectos comunitarios",
-    "verMas":"Ver publicación"
-
-  },
 
   "footer":{
     "redes":"Capacitación y compromiso con la comunidad, también en redes",
@@ -173,6 +184,54 @@
 
   },
 
+  
+
+  "concejo":{
+    
+    "titulo":"Concejo de Administración",
+    "texto1":"El Consejo de Administración es el órgano máximo de gobierno y administración de una fundación: dirige la entidad, administra su patrimonio y toma las decisiones clave para cumplir el fin de bien común previsto en el estatuto.",
+
+    "1":{
+      "nombre":"Andrés José Majer",
+      "rol":"Presidente"
+    },
+
+    
+    "2":{
+      "nombre":"Josefa Ramona Torres",
+      "rol":"Secretaria"
+    },
+
+    "3":{
+      "nombre":"Cristina Irene Majer",
+      "rol":"Tesorera"
+    },
+
+    "4":{
+      "nombre":"Lorena Paola Alvarez",
+      "rol":"Vocal"
+    },
+
+    "5":{
+      "nombre":"Luis Marino Díaz",
+      "rol":"Vocal"
+    },
+
+    "6":{
+      "nombre":"Falta",
+      "rol":"Vocal"
+    },
+
+    "7":{
+      "nombre":"Falta",
+      "rol":"Vocal"
+    }
+
+
+
+
+  },
+
 
      "voluntarios":{
       "strong":"Voluntariado en la fundación",
@@ -215,6 +274,17 @@
 
       },
 
+  "circularletters": {
+    "tag": "Documentación institucional",
+    "heading": "Cartas circulares",
+    "intro": "Consultá las cartas circulares emitidas por la Fundación. Encontrá y descargá la documentación correspondiente a cada año.",
+    "document": "Circular",
+    "view": "Ver PDF",
+    "download": "Descargar PDF",
+    "emptyTitle": "No hay circulares publicadas",
+    "emptyDescription": "Todavía no se han publicado cartas circulares para este año."
+  },
+
 
   "escuela":{
 
@@ -229,7 +299,52 @@
 
 
 
+    },
+
+    "contactschool": {
+      "tag": "Estamos para ayudarte",
+      "heading": "Contactate con nosotros",
+      "intro": "Queremos estar cerca tuyo. Encontrá nuestros canales de comunicación y conocé dónde estamos.",
+      "cardLabel": "Contacto",
+      "channels": {
+        "title": "Nuestros canales de contacto",
+        "description": "Elegí el medio que prefieras para comunicarte con nosotros.",
+        "facebook": {
+          "title": "Facebook",
+          "description": "Seguinos en nuestra página oficial y conocé nuestras novedades.",
+          "label": "Visitar página"
+        },
+        "instagram": {
+          "title": "Instagram",
+          "description": "Compartimos actividades, proyectos y momentos de nuestra comunidad.",
+          "label": "Seguinos"
+        },
+        "phone": {
+          "title": "Teléfono",
+          "description": "Comunicate con nuestra institución para realizar consultas.",
+          "label": "Enviar mensaje"
+        },
+        "email": {
+          "title": "Correo electrónico",
+          "description": "Escribinos y estaremos encantados de responderte.",
+          "label": "Enviar mensaje"
+        }
+      },
+      "location": {
+        "tag": "Nuestra institución",
+        "title": "¿Dónde estamos?",
+        "description": "Te esperamos en nuestra institución.",
+        "button": "Cómo llegar",
+        "mapTitle": "Ubicación de la Escuela Amntena N.º 34"
+      }
     }
+
+
+    
+
+    
+
+    
   },
 
   "ofertaEducativa":{
@@ -427,7 +542,12 @@
 
     }
 
+
+    
+
   },
+
+
 
 
 
@@ -491,6 +611,7 @@
     "banco":"Banco",
     "bna":"Banco Nación Argentina",
     "numero":"Número",
+    "cbu":"CBU Nº",
     "sucursal":"Sucursal",
     "titular":"Titular",
     "correo":"Correo electrónico",

@@ -37,12 +37,12 @@ const RedesButton = () => {
       enlace: "https://instagram.com/TU_USUARIO",
       nombre: "Instagram",
     },
-    {
-      icono: <FaTiktok size={22} />,
-      color: "bg-black hover:bg-gray-800",
-      enlace: "https://tiktok.com/@TU_USUARIO",
-      nombre: "TikTok",
-    },
+    // {
+    //   icono: <FaTiktok size={22} />,
+    //   color: "bg-black hover:bg-gray-800",
+    //   enlace: "https://tiktok.com/@TU_USUARIO",
+    //   nombre: "TikTok",
+    // },
   ];
 
   return (
@@ -64,7 +64,7 @@ const RedesButton = () => {
             aria-label={red.nombre}
             className={`
               ${red.color}
-              w-14 h-14
+              w-20 h-20
               rounded-full
               flex items-center justify-center
               text-white
@@ -83,10 +83,10 @@ const RedesButton = () => {
       <button
         onClick={() => setAbierto(!abierto)}
         className="
-          w-14 h-14
+          w-20 h-20
           rounded-full
-          bg-green-800
-          hover:bg-green-900
+          bg-blue-800
+          hover:bg-blue-500
           text-white
           flex items-center justify-center
           shadow-2xl

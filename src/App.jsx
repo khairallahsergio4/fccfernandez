@@ -20,6 +20,8 @@ import ScrollToTop from './Components/ScrollToTop.jsx'
 import Tourism from './Components/Foundation/parts/Tourism.jsx'
 import ContactSection from './Components/Contact/ContactSection.jsx'
 import DonateSection from './Components/Donate/DonateSection.jsx'
+import ContactSchool from './Components/School/ContactSchool.jsx'
+import CircularLetters from './Components/Foundation/CircularLetters.jsx'
 
 
 function App() {
@@ -34,6 +36,7 @@ function App() {
       <Route path="/" element={<Welcome />} />
       <Route path="/home" element={<Home />} />
       <Route path="/who" element={<Who/>} />
+      <Route path="/circular" element={<CircularLetters/> } />
       <Route path="/history" element={<History/>} />
       <Route path="/volunteers" element={<Volunteers/>} />
       <Route path="/garden" element={<Garden/>} />
@@ -45,6 +48,8 @@ function App() {
       <Route path="/offer" element={<Offer/>} />
       <Route path="/teachers" element={<Teachers/>} />
       <Route path="/registration" element={<Registration/>} />
+      <Route path="/contactschool" element={<ContactSchool/> } />
+
 
 
       <Route path="/honey" element={<Honey/>} />

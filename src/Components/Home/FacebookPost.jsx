@@ -1,71 +1,137 @@
-import noticias from "../../data/noticias.json"
-import { Calendar, ArrowRight } from "lucide-react";
+
+import {
+  FaFacebookF,
+  FaArrowRight,
+  FaNewspaper,
+} from "react-icons/fa";
 import { useLang } from "../../hooks/useLang";
 
-
 export default function FacebookPost() {
-  const {t}= useLang();
-  return (
-    <section className="news-section py-20 bg-gradient-to-b from-slate-50 to-white">
-      <div className="max-w-7xl mx-auto px-4">
+  const { t } = useLang();
 
-        <div className="text-center mb-14">
-          <span className="inline-block px-4 py-2 bg-blue-100 text-blue-700 rounded-full font-semibold">
-            {t("noticias.titulo")}
+  // Reemplazar por la URL real de la Fundación
+  const facebookUrl = "https://www.facebook.com/FCCF.ARGENTINA/";
+
+  const iframeUrl =
+    `https://www.facebook.com/plugins/page.php?` +
+    `href=${encodeURIComponent(facebookUrl)}` +
+    `&tabs=timeline` +
+    `&width=500` +
+    `&height=850` +
+    `&small_header=false` +
+    `&adapt_container_width=true` +
+    `&hide_cover=false` +
+    `&show_facepile=false`;
+
+  return (
+    <section className="py-16 md:py-24 bg-gray-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        {/* Encabezado */}
+        <div className="max-w-2xl mb-12">
+          <span className="inline-flex items-center gap-2 text-sm font-semibold tracking-wider uppercase text-[#286044] mb-3">
+            <FaFacebookF />
+            {t("noticias.tag")}
           </span>
 
-          <h2 className="text-4xl md:text-5xl font-bold text-slate-800 mt-4">
-            {t("noticias.subtitulo")}
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            {t("noticias.heading")}
           </h2>
 
-          <p className="text-slate-600 max-w-2xl mx-auto mt-4">
-            {t("noticias.texto")}
+          <p className="text-gray-600 leading-relaxed">
+            {t("noticias.intro")}
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {noticias.map((noticia) => (
-            <article
-              key={noticia.id}
-              className="group bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2"
-            >
-              <div className="overflow-hidden">
-                <img
-                  src={noticia.imagen}
-                  alt={noticia.titulo}
-                  className="w-full h-60 object-cover group-hover:scale-110 transition duration-500"
-                />
+        {/* Contenido principal */}
+        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_500px] gap-10 lg:gap-14 items-start">
+
+          {/* Presentación institucional */}
+          <div className="lg:sticky lg:top-24">
+            <div className="w-16 h-16 rounded-2xl bg-[#286044]/10 flex items-center justify-center mb-6">
+              <FaFacebookF className="text-[#1877F2] text-3xl" />
+            </div>
+
+            <h3 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              {t("noticias.subtitle")}
+            </h3>
+
+            <p className="text-gray-600 leading-relaxed mb-8 max-w-lg">
+              {t("noticias.description")}
+            </p>
+
+            <div className="flex items-center gap-3 mb-8">
+              <div className="w-11 h-11 rounded-xl bg-white shadow-sm border border-gray-200 flex items-center justify-center">
+                <FaNewspaper className="text-[#286044] text-lg" />
               </div>
 
-              <div className="p-6">
-
-                <div className="flex items-center gap-2 text-sm text-slate-500 mb-3">
-                  <Calendar size={16} />
-                  {noticia.fecha}
-                </div>
-
-                <h3 className="text-xl font-bold text-slate-800 mb-3">
-                  {noticia.titulo}
-                </h3>
-
-                <p className="text-slate-600 mb-6 line-clamp-3">
-                  {noticia.descripcion}
+              <div>
+                <p className="font-semibold text-gray-900 text-sm">
+                  {t("noticias.newsTitle")}
                 </p>
-
-                <a
-                  href={noticia.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 text-blue-600 font-semibold hover:text-blue-800 transition"
-                >
-                  {t("noticias.verMas")}
-                  <ArrowRight size={18} />
-                </a>
+                <p className="text-sm text-gray-500">
+                  {t("noticias.newsDescription")}
+                </p>
               </div>
-            </article>
-          ))}
-        </div>
+            </div>
 
+            <a
+              href={facebookUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-3 px-6 py-3.5 rounded-xl bg-[#1877F2] text-white font-semibold hover:bg-[#1666cc] transition-all shadow-sm hover:shadow-md"
+            >
+              <FaFacebookF />
+              {t("noticias.button")}
+              <FaArrowRight className="text-sm" />
+            </a>
+          </div>
+
+          {/* Facebook Feed */}
+          <div className="w-full max-w-[500px] mx-auto lg:mx-0 lg:justify-self-end">
+
+            <div className="flex items-center justify-between mb-4">
+              <div>
+                <h3 className="font-bold text-gray-900">
+                  {t("noticias.feedTitle")}
+                </h3>
+                <p className="text-xs text-gray-500 mt-1">
+                  {t("noticias.feedDescription")}
+                </p>
+              </div>
+
+              <div className="w-10 h-10 rounded-full bg-[#1877F2]/10 flex items-center justify-center">
+                <FaFacebookF className="text-[#1877F2]" />
+              </div>
+            </div>
+
+            <div className="w-full bg-white rounded-2xl overflow-hidden shadow-md border border-gray-200">
+              <iframe
+                key={facebookUrl}
+                title="Publicaciones de Facebook de la Fundación"
+                src={iframeUrl}
+                width="500"
+                height="850"
+                style={{
+                  border: "none",
+                  width: "100%",
+                  display: "block",
+                  minHeight: "850px",
+                }}
+                scrolling="yes"
+                frameBorder="0"
+                loading="lazy"
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                allowFullScreen
+              />
+            </div>
+
+            <p className="text-xs text-gray-400 text-center mt-4">
+              {t("noticias.footer")}
+            </p>
+          </div>
+
+        </div>
       </div>
     </section>
   );

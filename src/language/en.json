@@ -17,7 +17,8 @@
       "item4":"History",
       "item5":"German Volunteers",
       "item6":"Kindergarten",
-      "item7":"Tourism"
+      "item7":"Tourism",
+      "item8":"Contact"
     },
 
     "escuela":{
@@ -25,7 +26,9 @@
       "item2":"About the School",
       "item3":"Educational Programme",
       "item4":"Management and Teaching Staff",
-      "item5":"Enrolment"
+      "item5":"Enrolment",
+      "item6":"Contact"
+
     },
 
      "productos":{
@@ -89,14 +92,19 @@
   },
 
 
-  "noticias":{
-
-    "titulo":"News and Updates",
-    "subtitulo":"What's happening at the Foundation",
-    "texto":"Find out about our activities, training courses, events and community projects",
-    "verMas":"View Post"
-
-  },
+ "noticias": {
+  "tag": "Follow us on social media",
+  "heading": "Latest News",
+  "intro": "Discover the activities, projects, and news from our Foundation.",
+  "subtitle": "We stay connected with our community",
+  "description": "Through our Facebook page, we share institutional news, educational activities, projects, and important moments from our community.",
+  "newsTitle": "News and Activities",
+  "newsDescription": "Discover what we do every day.",
+  "button": "Visit our Facebook page",
+  "feedTitle": "Recent Posts",
+  "feedDescription": "Our activity on Facebook",
+  "footer": "Follow us on Facebook to stay up to date."
+},
 
   "footer":{
     "redes":"Training and commitment to the community, on social media too",
@@ -214,6 +222,17 @@
 
       },
 
+  "circularletters": {
+    "tag": "Institutional documents",
+    "heading": "Circular Letters",
+    "intro": "Browse the circular letters issued by the Foundation. Find and download documents from each year.",
+    "document": "Circular",
+    "view": "View PDF",
+    "download": "Download PDF",
+    "emptyTitle": "No circular letters published",
+    "emptyDescription": "No circular letters have been published for this year yet."
+  },
+
 
   "escuela":{
 
@@ -228,7 +247,47 @@
 
 
 
+    },
+
+
+"contactschool": {
+  "tag": "We're here to help",
+  "heading": "Get in touch with us",
+  "intro": "We want to stay connected with you. Find our contact channels and discover where we are.",
+  "cardLabel": "Contact",
+  "channels": {
+    "title": "Our contact channels",
+    "description": "Choose your preferred way to get in touch with us.",
+    "facebook": {
+      "title": "Facebook",
+      "description": "Follow our official page and stay up to date with our latest news.",
+      "label": "Visit our page"
+    },
+    "instagram": {
+      "title": "Instagram",
+      "description": "Discover activities, projects and special moments from our community.",
+      "label": "Follow us"
+    },
+    "phone": {
+      "title": "Phone",
+      "description": "Contact our institution if you have any questions or inquiries.",
+      "label": "Send a message"
+    },
+    "email": {
+      "title": "Email",
+      "description": "Send us a message. We'll be happy to answer your questions.",
+      "label": "Send a message"
     }
+  },
+  "location": {
+    "tag": "Our institution",
+    "title": "Where are we?",
+    "description": "We look forward to welcoming you to our institution.",
+    "button": "Get directions",
+    "mapTitle": "Location of Amntena School No. 34"
+  }
+}
+
   },
 
   "ofertaEducativa":{
@@ -488,6 +547,7 @@
     "banco":"Bank",
     "bna":"Banco Nación Argentina",
     "numero":"Account Number",
+    "cbu":"CBU Nº",
     "sucursal":"Branch",
     "titular":"Account Holder",
     "correo":"Email",

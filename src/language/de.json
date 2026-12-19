@@ -16,7 +16,8 @@
       "item4": "Geschichte",
       "item5": "Deutsche Freiwillige",
       "item6": "Kindergarten",
-      "item7": "Tourismus"
+      "item7": "Tourismus",
+       "item8":"Kontakt"
     },
 
     "escuela": {
@@ -24,7 +25,9 @@
       "item2": "Institutionelles",
       "item3": "Bildungsangebot",
       "item4": "Leitung und Lehrkräfte",
-      "item5": "Anmeldungen"
+      "item5": "Anmeldungen",
+      "item6":"Kontakt"
+
     },
 
     "productos": {
@@ -88,14 +91,20 @@
   },
 
 
-  "noticias": {
 
-    "titulo": "Neuigkeiten und Aktuelles",
-    "subtitulo": "Was in der Stiftung passiert",
-    "texto": "Erfahren Sie mehr über unsere Aktivitäten, Ausbildungen, Veranstaltungen und Gemeinschaftsprojekte",
-    "verMas": "Beitrag ansehen"
-
-  },
+"noticias": {
+  "tag": "Folgen Sie uns",
+  "heading": "Aktuelle Neuigkeiten",
+  "intro": "Entdecken Sie die Aktivitäten, Projekte und Neuigkeiten unserer Stiftung.",
+  "subtitle": "Wir sind mit unserer Gemeinschaft verbunden",
+  "description": "Auf unserer Facebook-Seite teilen wir institutionelle Neuigkeiten, Bildungsaktivitäten, Projekte und wichtige Momente unserer Gemeinschaft.",
+  "newsTitle": "Neuigkeiten und Aktivitäten",
+  "newsDescription": "Entdecken Sie unsere tägliche Arbeit.",
+  "button": "Unsere Facebook-Seite besuchen",
+  "feedTitle": "Neueste Beiträge",
+  "feedDescription": "Unsere Aktivitäten auf Facebook",
+  "footer": "Folgen Sie uns auf Facebook, um auf dem Laufenden zu bleiben."
+},
 
   "footer": {
     "redes": "Ausbildung und Engagement für die Gemeinschaft – auch in den sozialen Netzwerken",
@@ -212,6 +221,17 @@
 
     },
 
+"circularletters": {
+    "tag": "Institutionelle Dokumente",
+    "heading": "Rundschreiben",
+    "intro": "Hier finden Sie die von der Stiftung herausgegebenen Rundschreiben. Sie können die Dokumente des jeweiligen Jahres ansehen und herunterladen.",
+    "document": "Rundschreiben",
+    "view": "PDF ansehen",
+    "download": "PDF herunterladen",
+    "emptyTitle": "Keine Rundschreiben veröffentlicht",
+    "emptyDescription": "Für dieses Jahr wurden noch keine Rundschreiben veröffentlicht."
+  },
+
 
   "escuela": {
 
@@ -226,7 +246,47 @@
 
 
 
+    },
+
+
+"contactschool": {
+  "tag": "Wir sind für Sie da",
+  "heading": "Kontaktieren Sie uns",
+  "intro": "Wir möchten mit Ihnen in Kontakt bleiben. Hier finden Sie unsere Kontaktmöglichkeiten und erfahren, wo Sie uns finden.",
+  "cardLabel": "Kontakt",
+  "channels": {
+    "title": "Unsere Kontaktmöglichkeiten",
+    "description": "Wählen Sie den Kommunikationsweg, der Ihnen am besten passt.",
+    "facebook": {
+      "title": "Facebook",
+      "description": "Folgen Sie unserer offiziellen Seite und erfahren Sie mehr über unsere Neuigkeiten.",
+      "label": "Seite besuchen"
+    },
+    "instagram": {
+      "title": "Instagram",
+      "description": "Entdecken Sie Aktivitäten, Projekte und besondere Momente unserer Gemeinschaft.",
+      "label": "Folgen Sie uns"
+    },
+    "phone": {
+      "title": "Telefon",
+      "description": "Kontaktieren Sie unsere Einrichtung, wenn Sie Fragen haben.",
+      "label": "Nachricht senden"
+    },
+    "email": {
+      "title": "E-Mail",
+      "description": "Schreiben Sie uns. Wir beantworten Ihre Fragen gerne.",
+      "label": "Nachricht senden"
     }
+  },
+  "location": {
+    "tag": "Unsere Einrichtung",
+    "title": "Wo finden Sie uns?",
+    "description": "Wir freuen uns auf Ihren Besuch.",
+    "button": "Wegbeschreibung",
+    "mapTitle": "Standort der Schule Amntena Nr. 34"
+  }
+}
+
   },
 
   "ofertaEducativa": {
@@ -485,6 +545,7 @@
     "banco": "Bank",
     "bna": "Banco Nación Argentina",
     "numero": "Kontonummer",
+    "cbu":"CBU Nº",
     "sucursal": "Filiale",
     "titular": "Kontoinhaber",
     "correo": "E-Mail",

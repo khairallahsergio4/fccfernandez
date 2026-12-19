@@ -6,29 +6,36 @@ import {
   FaTiktok,
   FaYoutube,
 } from "react-icons/fa";
+import { Link } from 'react-router-dom';
+
 
 export default function Footer() {
   const { t } = useLang();
 
   const fundacion = [
-    { name: t("menu.lafundacion.item2"), href: "#" },
-    { name: t("menu.lafundacion.item3"), href: "#" },
-    { name: t("menu.lafundacion.item4"), href: "#" },
-    { name: t("menu.lafundacion.item5"), href: "#" },
-    { name: t("menu.lafundacion.item6"), href: "#" },
+    { name: t("menu.lafundacion.item2"), href: "/who" },
+    { name: t("menu.lafundacion.item3"), href: "/administration" },
+    { name: t("menu.lafundacion.item4"), href: "/circular" },
+    { name: t("menu.lafundacion.item5"), href: "/history" },
+    { name: t("menu.lafundacion.item6"), href: "/volunteers" },
+    { name: t("menu.lafundacion.item7"), href: "/garden" },
+    { name: t("menu.lafundacion.item8"), href: "/tourism" },
+    { name: t("menu.lafundacion.item9"), href: "/contact" },
+
   ];
 
   const escuela = [
-    { name: t("menu.escuela.item2"), href: "#" },
-    { name: t("menu.escuela.item3"), href: "#" },
-    { name: t("menu.escuela.item4"), href: "#" },
-    { name: t("menu.escuela.item5"), href: "#" },
+    { name: t("menu.escuela.item2"), href: "/institutional" },
+    { name: t("menu.escuela.item3"), href: "/offer" },
+    { name: t("menu.escuela.item4"), href: "/teachers" },
+    { name: t("menu.escuela.item5"), href: "/registration" },
+    { name: t("menu.escuela.item6"), href: "/contactschool" },
+
   ];
 
   const productos = [
-    { name: t("menu.productos.item2"), href: "#" },
-    { name: t("menu.productos.item3"), href: "#" },
-    { name: t("menu.productos.item4"), href: "#" },
+    { name: t("menu.productos.item2"), href: "/honey" },
+    { name: t("menu.productos.item3"), href: "/energies" },
   ];
 
   return (
@@ -59,18 +66,16 @@ export default function Footer() {
 
             <ul className="space-y-4 text-sm">
               <li>
-                <a href="https://maps.app.goo.gl/tb7vq8px9Sf8Jm5J8" target="_blank" className="hover:text-white transition">
+                <a href="https://maps.app.goo.gl/9k4mX9unsyuLPpAY7" target="_blank" className="hover:text-white transition">
                   {t("footer.mapa")}
                 </a>
               </li>
               {fundacion.map((item) => (
                 <li key={item.name}>
-                  <a
-                    href={item.href}
-                    className="hover:text-white transition"
-                  >
+
+                  <Link className="hover:text-white transition" to={item.href}>
                     {item.name}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -85,33 +90,31 @@ export default function Footer() {
             <ul className="space-y-4 text-sm">
               {escuela.map((item) => (
                 <li key={item.name}>
-                  <a
-                    href={item.href}
-                    className="hover:text-white transition"
-                  >
+                         <Link className="hover:text-white transition" to={item.href}>
                     {item.name}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
 
                {/* Redes */}
             <div className="flex gap-5 mt-8">
-              <a href="#" className="hover:text-white transition">
+
+              <a href="https://www.facebook.com/EscuelaAmntena34" className="hover:text-white transition" target="blank">
                 <FaFacebook className="text-xl" />
               </a>
 
-              <a href="#" className="hover:text-white transition">
+              <a href="https://www.instagram.com/efpcl34?gwpx=dzJjZXRiMnl0aWlk" className="hover:text-white transition" target="blank">
                 <FaInstagram className="text-xl" />
               </a>
 
-              <a href="#" className="hover:text-white transition">
+              {/* <a href="#" className="hover:text-white transition">
                 <FaTiktok className="text-xl" />
               </a>
 
               <a href="#" className="hover:text-white transition">
                 <FaYoutube className="text-xl" />
-              </a>
+              </a> */}
             </div>
           </div>
 
@@ -124,32 +127,12 @@ export default function Footer() {
             <ul className="space-y-4 text-sm">
               {productos.map((item) => (
                 <li key={item.name}>
-                  <a
-                    href={item.href}
-                    className="hover:text-white transition"
-                  >
+                           <Link className="hover:text-white transition" to={item.href}>
                     {item.name}
-                  </a>
+                  </Link>
                 </li>
               ))}
 
-              <li>
-                <a
-                  href="#"
-                  className="hover:text-white transition"
-                >
-                  {t("menu.contacto")}
-                </a>
-              </li>
-
-              <li>
-                <a
-                  href="#"
-                  className="hover:text-white transition"
-                >
-                  {t("menu.donar")}
-                </a>
-              </li>
             </ul>
           </div>
         </div>
