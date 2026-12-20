@@ -16,7 +16,7 @@ export default function NavBar() {
   return (
     <header className="site-header">
       <nav className="site-nav" aria-label="Global">
-        <Link to="/home" className="brand"><img src={logo} alt="FCCF" /><h2 className='text-sm font-serif'>{t('web.nombreFundacion')}</h2></Link>
+        <Link to="/home" className="brand"><img src={logo} alt="FCCF" /><h1 className='lg:text-lg sm:text-sm md:text-md text-[10px] font-serif leading-tight'>{t('web.nombreFundacion')}</h1></Link>
         <PopoverGroup className="desktop-navigation">
           {groups.map(group => <Popover key={group.title} className="relative">
             <PopoverButton className="nav-trigger">{t(group.title)}<ChevronDown size={14} aria-hidden="true" /></PopoverButton>

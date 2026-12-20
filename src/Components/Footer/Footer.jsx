@@ -140,7 +140,8 @@ export default function Footer() {
         {/* Línea inferior */}
         <div className="border-t border-gray-800 mt-16 pt-8 text-sm text-gray-500 flex flex-col md:flex-row justify-center gap-4">
           <span>
-            <a href="">© 2026 {t("web.nombreFundacion")} - {t("footer.desarrollado")}</a>
+
+            <a href="https://wa.me/543855307491" target="blank">© {new Date().getFullYear()} {t("web.nombreFundacion")} - {t("footer.desarrollado")}</a>
             
           </span>
 

@@ -18,6 +18,12 @@ export default function Welcome() {
     }
   }, [navigate]);
 
+const seleccionarIdioma = (idioma) => {
+  cambiar(idioma);
+  navigate("/home", { replace: true });
+};
+
+
   return (
     <div className="welcome-screen fixed inset-0 flex items-center justify-center overflow-hidden">
 
@@ -44,21 +50,21 @@ export default function Welcome() {
         <div className="flex flex-col gap-2 sm:gap-3">
 
           <button
-            onClick={() => cambiar("es")}
+            onClick={() => seleccionarIdioma("es")}
             className="bg-green-100 hover:bg-green-800 hover:text-white text-green-800 py-2 sm:py-2.5 rounded-lg text-sm sm:text-base font-semibold transition transform hover:scale-105 border border-green-300 w-full"
           >
             🇦🇷 Español
           </button>
 
           <button
-            onClick={() => cambiar("de")}
+            onClick={() => seleccionarIdioma("de")}
             className="bg-green-100 hover:bg-green-800 hover:text-white text-green-800 py-2 sm:py-2.5 rounded-lg text-sm sm:text-base font-semibold transition transform hover:scale-105 border border-green-300 w-full"
           >
             🇩🇪 Deutsch
           </button>
 
           <button
-            onClick={() => cambiar("en")}
+            onClick={() => seleccionarIdioma("en")}
             className="bg-green-100 hover:bg-green-800 hover:text-white text-green-800 py-2 sm:py-2.5 rounded-lg text-sm sm:text-base font-semibold transition transform hover:scale-105 border border-green-300 w-full"
           >
             🇺🇸 English

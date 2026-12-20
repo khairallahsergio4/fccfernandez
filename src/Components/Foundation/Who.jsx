@@ -19,7 +19,7 @@ export default function Who () {
           </div>
 
           {/* Contenido */}
-          <div>
+          <div className="text-justify">
             <span className="text-cyan-700 font-semibold uppercase tracking-wider">
               {t("quienesSomos.strong")}
             </span>

@@ -100,3 +100,116 @@ p { text-wrap: pretty; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+
+/* =========================================
+   TABLETS - VERTICAL
+   768px a 1023px
+========================================= */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+  .site-nav {
+    padding: 14px 28px;
+  }
+
+  .home-hero {
+    width: 100%;
+    max-width: 100%;
+    grid-template-columns: 1fr;
+    padding: 40px 35px;
+    gap: 35px;
+  }
+
+  .hero-copy {
+    max-width: 100%;
+  }
+
+  .hero-gallery {
+    width: 100%;
+    height: 450px;
+  }
+
+  .home-page > section:not(.home-hero) {
+    padding: 60px 30px;
+  }
+
+  .site-main,
+  .site-footer {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .mobile-toggle {
+    display: block;
+  }
+}
+
+/* =========================================
+   TABLETS - HORIZONTAL
+   1024px a 1366px
+========================================= */
+
+@media (min-width: 1024px) and (max-width: 1366px) {
+
+  .site-nav {
+    width: 100%;
+    max-width: 100%;
+    padding: 16px 28px;
+    gap: 14px;
+  }
+
+  .desktop-navigation,
+  .desktop-actions {
+    display: flex;
+    gap: 14px;
+  }
+
+  .nav-trigger {
+    font-size: 13px;
+  }
+
+  .home-hero {
+    width: 100%;
+    max-width: 100%;
+    grid-template-columns: 1fr 1fr;
+    padding: 40px 35px;
+    gap: 35px;
+  }
+
+  .hero-copy {
+    min-width: 0;
+  }
+
+  .hero-gallery {
+    width: 100%;
+    height: 460px;
+  }
+
+  .home-page > section:not(.home-hero) {
+    padding: 65px 35px;
+  }
+
+  .site-main,
+  .site-footer {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .mobile-toggle {
+    display: none;
+  }
+}
+
+/* =========================================
+   PANTALLAS GRANDES
+   Desde 1367px
+========================================= */
+
+@media (min-width: 1367px) {
+
+  .site-nav,
+  .home-hero {
+    max-width: 1700px;
+  }
+}

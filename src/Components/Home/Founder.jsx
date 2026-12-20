@@ -53,7 +53,7 @@ const Founder = () => {
           </div>
 
           {/* Texto */}
-          <div className="max-w-xl mx-auto lg:mx-0">
+          <div className="max-w-xl mx-auto lg:mx-0 text-justify">
 
             <h3 className="text-2xl font-semibold mb-5 text-center lg:text-left">
               {t("fundador.nombreFundador")}
@@ -81,7 +81,7 @@ const Founder = () => {
                   font-medium
                   px-4
                   py-4
-                  w-54
+                  w-60
                   rounded-lg
                   shadow-md
                   hover:shadow-xl
@@ -108,7 +108,7 @@ const Founder = () => {
                   font-medium
                   px-4
                   py-4
-                  w-54
+                  w-60
                   justify-center
                   rounded-lg
                   shadow-md

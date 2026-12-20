@@ -64,7 +64,7 @@ const RedesButton = () => {
             aria-label={red.nombre}
             className={`
               ${red.color}
-              w-20 h-20
+              w-14 h-14
               rounded-full
               flex items-center justify-center
               text-white
@@ -83,7 +83,7 @@ const RedesButton = () => {
       <button
         onClick={() => setAbierto(!abierto)}
         className="
-          w-20 h-20
+          w-14 h-14
           rounded-full
           bg-blue-800
           hover:bg-blue-500
